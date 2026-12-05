@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"id": {"videoId": "SAMPLE0001"}, "snippet": {"title": "[예시] 첫 번째 영상", "channelTitle": "예시 채널 A", "publishedAt": "2026-11-01T09:00:00Z"}},
+    {"id": {"videoId": "SAMPLE0002"}, "snippet": {"title": "[예시] 두 번째 영상", "channelTitle": "예시 채널 B", "publishedAt": "2026-11-02T09:00:00Z"}},
+    {"id": {"videoId": "SAMPLE0003"}, "snippet": {"title": "[예시] 세 번째 영상", "channelTitle": "예시 채널 A", "publishedAt": "2026-11-03T09:00:00Z"}}
+  ]
+}
